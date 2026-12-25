@@ -60,7 +60,7 @@ protected:
  */
 class retrieve_command_t: public command_t {
 public:
-    // retrieval commands responses contains useless foother
+    // retrieval commands responses contain useless footer
     typedef single_retrival_response_t response_t;
 
     /** C'tor.

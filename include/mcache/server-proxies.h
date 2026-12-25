@@ -102,7 +102,7 @@ private:
 
 namespace aux {
 
-/** Array of unitialized values.
+/** Array of uninitialized values.
  */
 template <typename type_t>
 class unitialized_array_t {

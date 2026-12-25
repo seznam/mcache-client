@@ -106,8 +106,8 @@ protected:
     bool stop;        //!< sentinel
 };
 
-/** Pool that using mod without key traveling. If some server is dead, than
- * theese keys are not cached.
+/** Pool that uses mod without key traveling. If some server is dead, then
+ * these keys are not cached.
  */
 template <typename hash_function_t>
 class mod_pool_t: public mod_pool_base_t {

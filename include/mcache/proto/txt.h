@@ -45,7 +45,7 @@ public:
 
     /** Deserialize server error strings. If response is not general error
      * resp::unrecognized response is returned. Method should be overloaded by
-     * paricular commands.
+     * particular commands.
      */
     response_t deserialize_header(const std::string &header) const;
 };
@@ -54,7 +54,7 @@ public:
  */
 class retrieve_command_t: public command_t {
 public:
-    // retrieval commands responses contains useless foother
+    // retrieval commands responses contain useless footer
     typedef single_retrival_response_t response_t;
 
     /** C'tor.
