@@ -94,7 +94,7 @@ public:
         set_body_callback(aux, body);
     }
 
-    /** Retutns command expected body size.
+    /** Returns command expected body size.
      */
     inline std::size_t expected_body_size() const { return bytes;}
 
@@ -158,7 +158,7 @@ public:
         set_body_callback(flags, aux, body);
     }
 
-    /** Retutns retrieval commands expected body size.
+    /** Returns retrieval commands expected body size.
      */
     inline std::size_t expected_body_size() const { return bytes;}
 
@@ -181,7 +181,7 @@ private:
 };
 
 // TODO(burlog): add support for multi-get
-// here should be vector of single and api for geting data by key
+// here should be vector of single and api for getting data by key
 
 } // namespace proto
 } // namespace mc

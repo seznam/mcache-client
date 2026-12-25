@@ -79,7 +79,7 @@ protected:
     opts_t opts;      //!< io options
 };
 
-/** Cripled pool of connections with single connection. It is not suitable for
+/** Crippled pool of connections with single connection. It is not suitable for
  * interthread usage.
  */
 template <typename connection_t>

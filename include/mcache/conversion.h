@@ -30,10 +30,10 @@
 namespace mc {
 namespace aux {
 
-// Macro fot detection of as() member function.
+// Macro for detection of as() member function.
 MCACHE_HAS_MEMBER(as);
 
-/** Fallback uninplemented function.
+/** Fallback unimplemented function.
  */
 template <typename> inline const char *format();
 

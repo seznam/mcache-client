@@ -126,7 +126,7 @@ public:
         // if server is not marked dead return immediately
         if (!shared->dead.load()) return true;
 
-        // check wether we shloud try make dead server alive
+        // check whether we should try to make dead server alive
         auto now = std::chrono::system_clock::now();
         if (now < shared->restoration.load()) return false;
 
@@ -160,14 +160,14 @@ public:
         // pick connection from pool of connections
         typedef typename command_t::response_t response_t;
         try {
-            // if command was finished successfuly then make server alive
+            // if command was finished successfully then make server alive
             connection_ptr_t connection = connections.pick();
             proto::command_parser_t<connection_t> parser(*connection);
             response_t response = parser.send(command);
             shared->dead.store(false);
             shared->fails.store(0);
 
-            // if command does not understand repsonse then does not return the
+            // if command does not understand response then does not return the
             // connection to pool (the connection will be closed)
             if (response.code() < proto::resp::error)
                 connections.push_back(connection);
